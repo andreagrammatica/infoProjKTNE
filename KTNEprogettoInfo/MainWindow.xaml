@@ -1,0 +1,80 @@
+﻿<Window x:Class="KTNEprogettoInfo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:KTNEprogettoInfo"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="0*"/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Grid Margin="149,73,177,85" Grid.Column="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="200*"/>
+                <ColumnDefinition Width="200*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition/>
+                <RowDefinition/>
+            </Grid.RowDefinitions>
+            <Button x:Name="ButtonPremi" Content="PREMI" Margin="10,10,48,10" Background="#FF0027FF" FontSize="36" PreviewMouseUp="bottoneRilaciato" PreviewMouseDown="bottonePremuto"/>
+            <TextBlock HorizontalAlignment="Left" Margin="157,0,0,0" TextWrapping="Wrap" VerticalAlignment="Center" Height="118" Width="0"/>
+            <Button x:Name="cavo1" Grid.Column="1" Content="" Margin="22,10,0,17" Background="Red" Click="cavo1_Click" HorizontalAlignment="Left" Width="13"/>
+            <Button x:Name="cavo2" Grid.Column="1" Content="" Margin="50,9,0,18" Background="#FF001BFF" HorizontalAlignment="Left" Width="13" Click="cavo2_Click"/>
+            <Button x:Name="cavo6" Grid.Column="1" Content="" Margin="162,9,0,18" Background="White" HorizontalAlignment="Left" Width="14" Click="cavo6_Click"/>
+            <Button x:Name="cavo5" Grid.Column="1" Content="" Margin="133,9,0,18" Background="Black" HorizontalAlignment="Left" Width="13" Click="cavo5_Click"/>
+            <Button x:Name="cavo4" Grid.Column="1" Content="" Margin="104,9,0,18" Background="#FFF1FF01" HorizontalAlignment="Left" Width="12" Click="cavo4_Click"/>
+            <Button x:Name="cavo3" Grid.Column="1" Content="" Margin="79,9,0,18" Background="#FF00FF04" HorizontalAlignment="Left" Width="13" Click="cavo3_Click"/>
+
+            <TextBlock x:Name="life1" Margin="10,10,164,10" Grid.Row="1" TextWrapping="Wrap" Text="X" FontSize="72" TextAlignment="Center"/>
+            <TextBlock x:Name="life3" Margin="148,11,24,9" Grid.Row="1" TextWrapping="Wrap" Text="X" FontSize="72" TextAlignment="Center"/>
+            <TextBlock x:Name="life2" Margin="78,10,94,10" Grid.Row="1" TextWrapping="Wrap" Text="X" FontSize="72" TextAlignment="Center"/>
+
+            <Button x:Name="buttonConferma" Grid.Column="1" Grid.Row="1" Content="OK" FontWeight="Bold" HorizontalAlignment="Left" VerticalAlignment="Center" Width="28" Height="119" Margin="6,0,0,0"/>
+
+            <Button x:Name="ButtonUp1" Grid.Column="1" Grid.Row="1" Content="up" HorizontalAlignment="Left" VerticalAlignment="Top" Width="28" Height="22" Margin="40,10,0,0"/>
+            <TextBlock x:Name="textButton1" Grid.Column="1" Grid.Row="1" Text="A" FontSize="32" TextAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center" Width="28" Margin="40,0,0,0"/>
+            <Button x:Name="ButtonDown1" Grid.Column="1" Grid.Row="1" Content="down" FontSize="10" HorizontalAlignment="Left" VerticalAlignment="Bottom" Width="28" Height="22" Margin="40,0,0,10"/>
+
+            <Button x:Name="ButtonUp2" Grid.Column="1" Grid.Row="1" Content="up" HorizontalAlignment="Left" VerticalAlignment="Top" Width="28" Height="22" Margin="72,10,0,0"/>
+            <TextBlock x:Name="textButton2" Grid.Column="1" Grid.Row="1" Text="S" FontSize="32" TextAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center" Width="28" Margin="72,0,0,0"/>
+            <Button x:Name="ButtonDown2" Grid.Column="1" Grid.Row="1" Content="down" FontSize="10" HorizontalAlignment="Left" VerticalAlignment="Bottom" Width="28" Height="22" Margin="72,0,0,10"/>
+
+            <Button x:Name="ButtonUp3" Grid.Column="1" Grid.Row="1" Content="up" HorizontalAlignment="Left" VerticalAlignment="Top" Width="28" Height="22" Margin="104,10,0,0"/>
+            <TextBlock x:Name="textButton3" Grid.Column="1" Grid.Row="1" Text="H" FontSize="32" TextAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center" Width="28" Margin="104,0,0,0"/>
+            <Button x:Name="ButtonDown3" Grid.Column="1" Grid.Row="1" Content="down" FontSize="10" HorizontalAlignment="Left" VerticalAlignment="Bottom" Width="28" Height="22" Margin="104,0,0,10"/>
+
+            <Button x:Name="ButtonUp4" Grid.Column="1" Grid.Row="1" Content="up" HorizontalAlignment="Left" VerticalAlignment="Top" Width="28" Height="22" Margin="136,10,0,0"/>
+            <TextBlock x:Name="textButton4" Grid.Column="1" Grid.Row="1" Text="N" FontSize="32" TextAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center" Width="28" Margin="136,0,0,0"/>
+            <Button x:Name="ButtonDown4" Grid.Column="1" Grid.Row="1" Content="down" FontSize="10" HorizontalAlignment="Left" VerticalAlignment="Bottom" Width="28" Height="22" Margin="136,0,0,10"/>
+
+            <Button x:Name="ButtonUp5" Grid.Column="1" Grid.Row="1" Content="up" HorizontalAlignment="Left" VerticalAlignment="Top" Width="28" Height="22" Margin="168,10,0,0"/>
+            <TextBlock x:Name="textButton5" Grid.Column="1" Grid.Row="1" Text="N" FontSize="32" TextAlignment="Center" HorizontalAlignment="Left" VerticalAlignment="Center" Width="28" Margin="168,0,0,0"/>
+            <Button x:Name="ButtonDown5" Grid.Column="1" Grid.Row="1" Content="down" FontSize="10" HorizontalAlignment="Left" VerticalAlignment="Bottom" Width="28" Height="22" Margin="168,0,0,10"/>
+
+            <Rectangle x:Name="luceBottone" Margin="0,10,10,10" Stroke="Black" HorizontalAlignment="Right" Width="28"/>
+            <Rectangle x:Name="spezzone1_Basso" Grid.Column="1" Margin="22,74,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="13" Height="47" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone1_Alto" Grid.Column="1" Margin="22,0,0,86" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="13" Height="42" VerticalAlignment="Bottom"/>
+            <Rectangle x:Name="spezzone2_Basso" Grid.Column="1" Margin="50,73,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="13" Height="47" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone2_Alto" Grid.Column="1" Margin="50,10,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="13" Height="47" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone6_Basso" Grid.Column="1" Margin="163,73,0,0" Stroke="Black" HorizontalAlignment="Left" Width="13" Height="47" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone5_Basso" Grid.Column="1" Margin="133,73,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="13" Height="47" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone4_Basso" Grid.Column="1" Margin="104,74,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="12" Height="46" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone3_Basso" Grid.Column="1" Margin="79,73,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="13" Height="47" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone6_Alto" Grid.Column="1" Margin="163,10,0,0" Stroke="Black" HorizontalAlignment="Left" Width="13" Height="42" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone5_Alto" Grid.Column="1" Margin="133,9,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="13" Height="47" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone4_Alto" Grid.Column="1" Margin="104,9,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="12" Height="47" VerticalAlignment="Top"/>
+            <Rectangle x:Name="spezzone3_Alto" Grid.Column="1" Margin="79,9,0,0" Stroke="Black" StrokeThickness="0" HorizontalAlignment="Left" Width="13" Height="47" VerticalAlignment="Top"/>
+        </Grid>
+        <Label Content="Timer:" Grid.ColumnSpan="2" HorizontalAlignment="Left" Height="28" Margin="10,10,0,0" VerticalAlignment="Top" Width="45"/>
+        <TextBlock x:Name="timer" Grid.ColumnSpan="2" HorizontalAlignment="Left" Height="28" Margin="55,10,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="47"/>
+        <TextBlock Grid.ColumnSpan="2" HorizontalAlignment="Left" Height="30" Margin="78,83,0,0" TextWrapping="Wrap" Text="seriale:" VerticalAlignment="Top" Width="66" FontSize="20"/>
+        <TextBlock Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="90,113,0,19" TextWrapping="Wrap" Text="W5A2 J F" Width="42" FontSize="38"/>
+        <Rectangle Grid.ColumnSpan="2" HorizontalAlignment="Left" Height="35" Margin="210,367,0,0" Stroke="Black" VerticalAlignment="Top" Width="112" StrokeThickness="0" Fill="Black"/>
+        <Rectangle Grid.ColumnSpan="2" HorizontalAlignment="Left" Height="35" Margin="327,367,0,0" Stroke="Black" VerticalAlignment="Top" Width="127" StrokeThickness="0" Fill="Black"/>
+        <Rectangle Grid.ColumnSpan="2" HorizontalAlignment="Left" Height="35" Margin="459,367,0,0" Stroke="Black" VerticalAlignment="Top" Width="135" StrokeThickness="0" Fill="Black"/>
+    </Grid>
+</Window>

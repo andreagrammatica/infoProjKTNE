@@ -1,0 +1,15 @@
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\bin\Debug\KTNEprogettoInfo.exe.config
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\bin\Debug\KTNEprogettoInfo.exe
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\bin\Debug\KTNEprogettoInfo.pdb
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo.csproj.AssemblyReference.cache
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\MainWindow.g.cs
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\App.g.cs
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo_MarkupCompile.cache
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo_MarkupCompile.lref
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\MainWindow.baml
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo.g.resources
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo.Properties.Resources.resources
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo.csproj.GenerateResource.cache
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo.csproj.CoreCompileInputs.cache
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo.exe
+D:\grammatica_infoTec\progettoInfo\KTNEprogettoInfo\KTNEprogettoInfo\obj\Debug\KTNEprogettoInfo.pdb
